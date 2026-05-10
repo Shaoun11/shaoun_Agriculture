@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarmWise Resource Center</title>
+  <meta name="description" content="FarmWise Resource Center offers practical farming lessons, crop records, pest response plans, and advisor contact support.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a class="logo" href="#home" aria-label="FarmWise home">
+        <span class="logo-icon">FW</span>
+        <span>FarmWise Center</span>
+      </a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#guides">Learning</a>
+        <a href="#crops">Crop Library</a>
+        <a href="#pests">Pest Plans</a>
+        <a href="#contact">Advisor Desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-layout">
+        <div>
+          <span class="small-label">Smart field support</span>
+          <h2>FarmWise Resource Center</h2>
+          <p>
+            A practical knowledge center for growers, students, and agriculture teams. Explore field lessons,
+            crop facts, pest response plans, and direct advisor support from one simple website.
+          </p>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=900&q=80" alt="Green vegetable field with farm rows">
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-strip" aria-label="Quick access links">
+      <div class="container quick-links">
+        <a href="#guides">01 Field Lessons</a>
+        <a href="#crops">02 Crop Records</a>
+        <a href="#pests">03 Pest Response</a>
+        <a href="#contact">04 Advisor Help</a>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Resource Areas</h2>
+      <div class="feature-grid">
+        <article class="card image-card">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=80" alt="Farmer holding fresh vegetables">
+          <span class="card-number">01</span>
+          <h3>Field Lessons</h3>
+          <p>Learning materials arranged by crop group, season, and production technique.</p>
+          <a class="link-button" href="#guides">Open lessons</a>
+        </article>
+        <article class="card image-card">
+          <img src="https://images.unsplash.com/photo-1524593166156-312f362cada0?auto=format&fit=crop&w=700&q=80" alt="Fresh fruits and vegetables on a table">
+          <span class="card-number">02</span>
+          <h3>Crop Records</h3>
+          <p>Profiles with varieties, soil needs, growing methods, nutrition, and end uses.</p>
+          <a class="link-button" href="#crops">Browse records</a>
+        </article>
+        <article class="card image-card">
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=700&q=80" alt="Close up of plant leaves in a farm">
+          <span class="card-number">03</span>
+          <h3>Pest Response</h3>
+          <p>Prevention, scouting, biological support, and safer treatment options.</p>
+          <a class="link-button" href="#pests">Check plans</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="guides" class="section light-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Field Lessons</h2>
+          <p>Use tabs or the select menu to review lessons by crop group, farm calendar, and growing system.</p>
+        </div>
+
+        <div class="controls">
+          <div class="tabs" role="tablist" aria-label="Farming guide categories">
+            <button class="tab active" type="button" data-guide="crop">Crop Types</button>
+            <button class="tab" type="button" data-guide="season">Seasons</button>
+            <button class="tab" type="button" data-guide="method">Farming Methods</button>
+          </div>
+
+          <label class="select-label">
+            Choose lesson category
+            <select id="guideSelect">
+              <option value="crop">Crop Types</option>
+              <option value="season">Seasons</option>
+              <option value="method">Farming Methods</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="guideContent" class="content-panel"></div>
+      </div>
+    </section>
+
+    <section id="crops" class="container section">
+      <div class="section-title">
+        <h2>Crop Records</h2>
+        <p>Browse major crop groups and select a crop to see variety, production, soil, harvest, nutrition, and usage details.</p>
+      </div>
+
+      <div class="controls">
+        <div class="tabs" role="tablist" aria-label="Crop categories">
+          <button class="tab active" type="button" data-crop-category="grains">Grains</button>
+          <button class="tab" type="button" data-crop-category="fruits">Fruits</button>
+          <button class="tab" type="button" data-crop-category="vegetables">Vegetables</button>
+          <button class="tab" type="button" data-crop-category="cash">Cash Crops</button>
+        </div>
+
+        <label class="select-label">
+          Choose crop record
+          <select id="cropSelect"></select>
+        </label>
+      </div>
+
+      <div id="cropContent" class="content-panel"></div>
+    </section>
+
+    <section id="pests" class="section light-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Pest Response Plans</h2>
+          <p>Combine prevention, field scouting, natural control, and low-impact remedies for better crop protection.</p>
+        </div>
+
+        <div class="controls">
+          <div class="tabs" role="tablist" aria-label="Pest control strategies">
+            <button class="tab active" type="button" data-pest="ipm">IPM</button>
+            <button class="tab" type="button" data-pest="monitoring">Monitoring</button>
+            <button class="tab" type="button" data-pest="biological">Biological Control</button>
+            <button class="tab" type="button" data-pest="organic">Organic Remedies</button>
+          </div>
+
+          <label class="select-label">
+            Choose response plan
+            <select id="pestSelect">
+              <option value="ipm">Integrated Pest Management</option>
+              <option value="monitoring">Monitoring and Early Detection</option>
+              <option value="biological">Biological Controls</option>
+              <option value="organic">Organic Remedies</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="pestContent" class="content-panel"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <div class="section-title">
+        <h2>Advisor Desk</h2>
+        <p>Send questions, request crop advice, or attach field photos and documents for review.</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="card">
+          <h3>Advisor Contact</h3>
+          <p><strong>Service:</strong> FarmWise Extension Desk</p>
+          <p><strong>Email:</strong> advisor@farmwise.example</p>
+          <p><strong>Phone:</strong> +1 555 728 3109</p>
+          <p><strong>Hours:</strong> Sunday-Thursday, 9:00 AM-4:00 PM</p>
+        </div>
+
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Support area
+            <select name="expertise" required>
+              <option value="">Select topic</option>
+              <option>Crop cultivation</option>
+              <option>Soil management</option>
+              <option>Irrigation</option>
+              <option>Pest control</option>
+              <option>Harvesting and storage</option>
+              <option>General agriculture</option>
+            </select>
+          </label>
+          <label>
+            Question details
+            <textarea name="message" rows="5" placeholder="Describe crop name, field condition, season, and problem signs." required></textarea>
+          </label>
+          <label>
+            Optional attachment
+            <input type="file" name="attachment" accept="image/*,.pdf,.doc,.docx">
+          </label>
+          <button type="submit">Send Request</button>
+          <p id="formStatus" class="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 FarmWise Resource Center. Static website ready for Netlify deployment.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

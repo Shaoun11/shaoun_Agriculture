@@ -1,0 +1,435 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background: #ffffff;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: min(1100px, calc(100% - 30px));
+  margin: 0 auto;
+}
+
+.header {
+  background: #1d4e89;
+  color: #ffffff;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #12355b;
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+nav a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 45px 0;
+  background: #eaf3fb;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.small-label {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #1d4e89;
+  font-weight: bold;
+}
+
+.hero h2 {
+  margin: 0 0 12px;
+  color: #12355b;
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+.hero p {
+  max-width: 760px;
+  margin: 0;
+  font-size: 17px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border: 1px solid #cddfd4;
+}
+
+.quick-strip {
+  background: #12355b;
+}
+
+.quick-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.quick-links a {
+  padding: 12px 8px;
+  color: #ffffff;
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.quick-links a:hover {
+  background: #1d4e89;
+}
+
+.section {
+  padding: 45px 0;
+}
+
+.light-section {
+  background: #f7fbff;
+  border-top: 1px solid #d6e4f2;
+  border-bottom: 1px solid #d6e4f2;
+}
+
+.section-title {
+  max-width: 850px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin: 0 0 10px;
+  color: #12355b;
+  font-size: 28px;
+}
+
+h3 {
+  margin: 0 0 10px;
+  color: #1d4e89;
+}
+
+p {
+  margin-top: 0;
+}
+
+.feature-grid,
+.contact-layout {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contact-layout {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+}
+
+.card,
+.content-panel,
+.contact-form {
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #d6e4f2;
+  border-radius: 4px;
+}
+
+.image-card {
+  padding: 18px;
+}
+
+.image-card img {
+  display: none;
+}
+
+.card-number {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #12355b;
+  font-weight: bold;
+}
+
+.link-button {
+  display: inline-block;
+  margin-top: 6px;
+  color: #d97706;
+  font-weight: bold;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  gap: 14px;
+  align-items: end;
+  margin-bottom: 16px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab,
+button {
+  padding: 9px 12px;
+  color: #ffffff;
+  background: #1d4e89;
+  border: 0;
+  border-radius: 4px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: normal;
+}
+
+.tab {
+  color: #1d4e89;
+  background: #ffffff;
+  border: 1px solid #b8cce0;
+}
+
+.tab.active,
+button:hover {
+  color: #ffffff;
+  background: #12355b;
+}
+
+.select-label,
+.contact-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: bold;
+}
+
+select,
+input,
+textarea {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px;
+  border: 1px solid #b8cce0;
+  border-radius: 4px;
+  font: inherit;
+  background: #ffffff;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.info-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.details-table th,
+.details-table td {
+  padding: 11px;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid #d6e4f2;
+}
+
+.details-table th {
+  width: 190px;
+  color: #ffffff;
+  background: #1d4e89;
+}
+
+.contact-form {
+  display: grid;
+  gap: 13px;
+}
+
+.status {
+  min-height: 24px;
+  margin: 0;
+  color: #d97706;
+  font-weight: bold;
+}
+
+.footer {
+  padding: 20px 0;
+  color: #ffffff;
+  text-align: center;
+  background: #12355b;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 850px) {
+  .controls,
+  .feature-grid,
+  .contact-layout,
+  .content-grid,
+  .hero-layout,
+  .quick-links {
+    grid-template-columns: 1fr;
+  }
+
+  .header-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px 12px;
+  }
+
+  .hero h2 {
+    font-size: 30px;
+  }
+
+  .hero {
+    padding: 34px 0;
+  }
+
+  .hero-image img {
+    max-height: 240px;
+  }
+
+  nav {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: min(100% - 22px, 1100px);
+  }
+
+  .header-content {
+    padding: 12px 0;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+
+  nav a {
+    padding: 4px 0;
+  }
+
+  .hero h2 {
+    font-size: 27px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .quick-links a {
+    padding: 10px 8px;
+    text-align: left;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .section {
+    padding: 34px 0;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  .tabs {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .tab,
+  button {
+    width: 100%;
+  }
+
+  .card,
+  .content-panel,
+  .contact-form {
+    padding: 15px;
+  }
+
+  .details-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .details-table th,
+  .details-table td {
+    min-width: 170px;
+  }
+}
